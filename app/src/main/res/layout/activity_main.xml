@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/Resultado_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sin procesar"
+        android:textAlignment="center"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/boton_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Realizar proceso"
+        android:textAlignment="center" />
+
+    <ImageView
+        android:id="@+id/imagen_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <Button
+        android:id="@+id/button_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Descargar imagen" />
+
+    <TextView
+        android:id="@+id/Titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Datos del servicio"
+        android:textAlignment="center"
+        android:textSize="24dp" />
+
+    <TextView
+        android:id="@+id/Resultado_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sin datos"
+        android:textAlignment="center" />
+
+    <Button
+        android:id="@+id/boton_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Obtener datos"
+        android:textAlignment="center" />
+</LinearLayout>
